@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-stone-100 dark:bg-[#12161f] text-stone-900 dark:text-stone-100 transition-colors duration-200;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #c9cdd6;
+  border-radius: 4px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #2a3040;
+}
+
+.ticket-card {
+  position: relative;
+}
+.ticket-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 34px;
+  border-top: 1.5px dashed rgb(214 218 225 / 1);
+}
+.dark .ticket-card::before {
+  border-top-color: rgb(42 48 64 / 1);
+}
